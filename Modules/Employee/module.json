@@ -1,0 +1,1 @@
+{"name":"Employee","alias":"employee","description":"Employee management and salary reports","keywords":["employee","salary"],"priority":0,"providers":["Modules\\Employee\\Providers\\EmployeeServiceProvider"],"files":[]}
